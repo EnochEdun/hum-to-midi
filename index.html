@@ -1,0 +1,24 @@
+<!Doctype html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Hum to MIDI</title>
+</head>
+
+<body>
+    <h1>Hum to MIDI</h1>
+    <button id="recordBtn">Start Recording</button>
+    <!-- Canvas = HTML element you can draw directly onto using JS - rectangles, lines, shapes - pixel by pixel via code rather than CSS/HTML -->
+    <!--<canvas id = "pianoRoll" width="460" height="300" style="background: #111; margin-top: 20px;"></canvas>-->
+    <div id="pianoRoll" style = "position: relative; width: 460px; height: 300px; background: #111; margin-top: 20px; overflow: hidden;"></div>
+    <button id="playBtn">Play Notes</button>
+    <button id="undoBtn">Undo</button>
+    <button id="redoBtn">Redo</button>
+
+    <label for = "bpmInput">BPM: </label>
+    <input type="number" id = "bpmInput" value = "120" min="20" max="300" style="width: 60px;">
+
+    <script type="module" src="dist/renderer.bundle.js"></script> <!-- tells Chromium to treat this file using the *modern* ES Module system (supports import/export) -->
+</body>
+</html>
+</html>
